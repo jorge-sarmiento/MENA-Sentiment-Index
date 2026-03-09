@@ -1,0 +1,25 @@
+# MENA Sentiment Index — Dependencies
+#
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+
+# NLP
+transformers>=4.30
+torch>=2.0
+
+# Statistical testing (required — no fallback)
+statsmodels>=0.14
+
+# Regime detection (Hamilton, 1989)
+hmmlearn>=0.3
+
+# Data ingestion
+feedparser>=6.0
+yfinance>=0.2.30
+requests>=2.28
+
+# Progress display
+tqdm>=4.65

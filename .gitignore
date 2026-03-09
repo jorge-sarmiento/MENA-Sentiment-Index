@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# HuggingFace model cache
+.cache/
+
+# GDELT collected data (reproducible via collect_gdelt.py)
+data/gdelt/
+data/cache/
+
+# Pipeline outputs
+output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+*.DS_Store
+Thumbs.db
+
+# R artifacts (not part of this project)
+.Rhistory
+.RData
+
+# Legacy version — kept locally for reference only
+Old/
+
+# Generated outputs (reproducible via pipeline)
+outputs/figures/
+outputs/series/
+outputs/validation/
